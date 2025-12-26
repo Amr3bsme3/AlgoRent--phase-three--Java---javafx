@@ -1,0 +1,199 @@
+/* Sidebar Button Styles */
+.sidebar-button {
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #E3F2FD;
+    -fx-text-fill: #1565C0;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 10, 0, 4, 4);
+}
+
+.sidebar-button:hover .label {
+    -fx-text-fill: #1565C0;
+}
+
+.sidebar-button:hover .image-view {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);
+}
+
+/* Action Button Styles */
+.action-button {
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.action-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #42A5F5, #1976D2);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 10, 0, 4, 4);
+}
+
+.action-button:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);
+}
+
+/* TableView Styles */
+.modern-table {
+    -fx-font-family: 'Segoe UI';
+    -fx-font-size: 13px;
+}
+
+.modern-table .column-header {
+    -fx-background-color: #F5F7FA;
+    -fx-border-color: #E0E0E0;
+    -fx-padding: 10px;
+}
+
+.modern-table .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E0E0E0;
+    -fx-padding: 8px;
+}
+
+.modern-table .table-row-cell:odd {
+    -fx-background-color: #F9FAFB;
+}
+
+.modern-table .table-row-cell:hover {
+    -fx-background-color: #E3F2FD;
+    -fx-cursor: hand;
+}
+
+/* GridPane Styles (for Recent Orders) */
+.modern-table .grid-pane {
+    -fx-background-color: #FFFFFF;
+}
+
+.modern-table .grid-pane .label {
+    -fx-padding: 8px;
+}
+
+.modern-table .grid-pane .row {
+    -fx-background-color: #FFFFFF;
+}
+
+.modern-table .grid-pane .row:odd {
+    -fx-background-color: #F9FAFB;
+}
+
+.modern-table .grid-pane .row:hover {
+    -fx-background-color: #E3F2FD;
+    -fx-cursor: hand;
+}
+
+/* TextField and PasswordField Styles */
+.text-field, .password-field {
+    -fx-background-color: #F9FAFB;
+    -fx-border-color: #E0E0E0;
+    -fx-border-radius: 5;
+    -fx-padding: 8px;
+    -fx-transition: all 0.3s ease;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #1E88E5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);
+}
+
+/* Hyperlink Styles */
+.login-hyperlink {
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.login-hyperlink:hover {
+    -fx-text-fill: #42A5F5;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-underline: true;
+}
+
+.progress-indicator {
+    -fx-progress-color: #1565C0; /* Matches your theme */
+}
+
+
+/* modern-dashboard.css */
+.sidebar-button:hover {
+    -fx-background-color: #E3F2FD;
+    -fx-text-fill: #1565C0;
+    -fx-cursor: hand;
+}
+
+.sidebar-button {
+    -fx-alignment: BASELINE-LEFT;
+    -fx-padding: 10px 15px;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header {
+    -fx-background-color: #1E88E5;
+    -fx-text-fill: white;
+    -fx-font-family: 'Segoe UI';
+    -fx-font-size: 14px;
+}
+
+.table-view .table-cell {
+    -fx-font-family: 'Segoe UI';
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER-LEFT;
+}
+
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 5, 5);
+}
+
+/* modern-dashboard.css */
+.sidebar-button:hover {
+    -fx-background-color: #E3F2FD;
+    -fx-text-fill: #1565C0;
+    -fx-cursor: hand;
+}
+
+.sidebar-button {
+    -fx-alignment: BASELINE-LEFT;
+    -fx-padding: 10px 15px;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header {
+    -fx-background-color: #1E88E5;
+    -fx-text-fill: white;
+    -fx-font-family: 'Segoe UI';
+    -fx-font-size: 14px;
+}
+
+.table-view .table-cell {
+    -fx-font-family: 'Segoe UI';
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER-LEFT;
+}
+
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 5, 5);
+}
+
+/* Notification Button Styles */
+#notificationButton:hover {
+    -fx-background-color: #E0E0E0;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+    -fx-cursor: hand;
+}
+
+#notificationButton:pressed {
+    -fx-background-color: #D0D0D0;
+    -fx-scale-x: 1.0;
+    -fx-scale-y: 1.0;
+}

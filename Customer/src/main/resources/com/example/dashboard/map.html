@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aswan Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        #map {
+            height: 100%;
+            width: 100%;
+        }
+        body, html {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        let map;
+        let markers = {};
+        let currentPath = [];
+
+        window.onerror = function(message, source, lineno, colno, error) {
+            console.error("Error: " + message + " at " + source + ":" + lineno);
+        };
+
+        function initializeMap(...locations) {
+            console.log("Initializing map with locations: ", locations);
+            const aswanCenter = [24.0889, 32.8998]; // Center of Aswan (lat, lng)
+            map = L.map('map').setView(aswanCenter, 12);
+
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(map);
+
+            locations.forEach(loc => {
+                const coords = getLocationCoords(loc);
+                if (coords) {
+                    const marker = L.marker(coords).addTo(map)
+                        .bindPopup(loc);
+                    markers[loc] = marker;
+                }
+            });
+            console.log("Map initialized successfully");
+        }
+
+        function getLocationCoords(location) {
+            const coords = {
+                'Elsadaka': [24.08170210602103, 32.9100620865076], // Al-Sadaka Train Station
+                'Kima': [24.0580, 32.9120], // KIMA Aswan – Tecnimont Site Offices
+                'ElSeil': [24.0605, 32.8714], // Al-Seil (Seheil Island area)
+                'ElEshara': [24.0778, 32.8917], // Approximate
+                'ElAkkad': [24.0700, 32.8900], // Approximate
+                'ElRedwan': [24.05486045074747, 32.883145999999996], // AL-RODWAN ST
+                'Koror': [24.0425, 32.8724], // Nagaa Al Karur
+                'ElMahmoudia': [24.0830, 32.9060], // Engineers' Buildings in Al-Mahmoudia
+                'ElSheikh Haroun': [24.0838, 32.9065], // Sheikh Haroun Mosque in Al-Mahmoudia
+                'ElNafak': [24.0800, 32.9000], // Aswan Tunnel near the Medical Center
+                'ElMahatta': [24.1002, 32.9023], // Aswan Railway Station
+                'Aswan Gedida': [24.190295415068736, 32.84498323739194], // New Aswan City
+                'ElAcademia': [24.046426785028977, 32.88111746080797], // AASTMT – South Valley Campus
+                'Aswan University': [23.9989, 32.8600], // Aswan University
+                'Moderia': [24.192421197798776, 32.85172455375486] // Aswan Security Directorate
+            };
+            return coords[location] || [24.0889, 32.8998]; // Default to Aswan center
+        }
+
+        function drawPath(start, end, mode = 'driving') {
+            console.log(`Drawing path from ${start} to ${end} with mode ${mode}`);
+            currentPath.forEach(segment => map.removeLayer(segment));
+            currentPath = [];
+
+            const startCoords = getLocationCoords(start);
+            const endCoords = getLocationCoords(end);
+            if (!startCoords || !endCoords) {
+                console.error("Invalid start or end coordinates");
+                alert("Invalid start or end location.");
+                return;
+            }
+
+            const url = `https://router.project-osrm.org/route/v1/${mode}/${startCoords[1]},${startCoords[0]};${endCoords[1]},${endCoords[0]}?overview=full&geometries=geojson`;
+            fetch(url, { mode: 'cors' })
+                .then(response => {
+                    console.log(`Response status: ${response.status}`);
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                    return response.json();
+                })
+                .then(data => {
+                    if (data.routes && data.routes.length > 0) {
+                        const route = data.routes[0].geometry.coordinates.map(coord => [coord[1], coord[0]]);
+                        console.log(`Route found: `, route);
+                        const polyline = L.polyline(route, {
+                            color: 'blue',
+                            weight: 3,
+                            opacity: 0.7
+                        }).addTo(map);
+                        currentPath.push(polyline);
+                        const bounds = L.latLngBounds(route);
+                        map.fitBounds(bounds);
+                        console.log("Path drawn successfully");
+                    } else {
+                        throw new Error('No route found');
+                    }
+                })
+                .catch(error => {
+                    console.error("Routing failed: ", error);
+                    alert("Failed to find a route. Check console for details or try walking mode.");
+                    // Fallback to straight line if OSRM fails
+                    const polyline = L.polyline([startCoords, endCoords], {
+                        color: 'blue',
+                        weight: 3,
+                        opacity: 0.7,
+                        dashArray: '5, 5'
+                    }).addTo(map);
+                    currentPath.push(polyline);
+                    map.fitBounds(L.latLngBounds([startCoords, endCoords]));
+                });
+        }
+
+        // Expose drawPath to Java
+        window.drawPathFromJava = function(start, end, mode) {
+            drawPath(start, end, mode);
+        };
+    </script>
+</head>
+<body>
+<div id="map"></div>
+</body>
+</html>

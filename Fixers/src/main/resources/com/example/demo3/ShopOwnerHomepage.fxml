@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<?import java.net.URL?>
+<AnchorPane fx:id="rootPane" prefHeight="750.0" prefWidth="1200.0" style="-fx-background-color: #FFFFFF;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo3.ShopOwnerHomepageController">
+    <stylesheets>
+        <URL value="@styles.css" />
+    </stylesheets>
+    <children>
+        <!-- Sidebar -->
+        <VBox fx:id="sidebar" prefWidth="250.0" spacing="0.0" style="-fx-background-color: #1A1F2A; -fx-padding: 20 0 20 0; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 2, 2);" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+                <HBox alignment="CENTER_LEFT" prefHeight="80.0" spacing="12.0" style="-fx-padding: 0 20 20 20;">
+                    <children>
+                        <StackPane prefHeight="50.0" prefWidth="50.0" style="-fx-background-color: #3B82F6; -fx-background-radius: 12; -fx-border-radius: 12;">
+                            <children>
+                                <Label text="AR" textFill="white">
+                                    <font>
+                                        <Font name="System Bold" size="20.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </StackPane>
+                        <Label style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #FFFFFF; -fx-font-family: 'System';" text="AlgoRent" />
+                    </children>
+                </HBox>
+
+                <Button fx:id="shopDashboardButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: #3B82F6; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: white; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Shop Dashboard">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="15.0" />
+                    </VBox.margin>
+                    <styleClass />
+                </Button>
+                <Button fx:id="addShopButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #D1D5DB; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Add Shop">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="5.0" />
+                    </VBox.margin>
+                    <styleClass />
+                </Button>
+                <Button fx:id="addOfferButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #D1D5DB; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Add Offer">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="5.0" />
+                    </VBox.margin>
+                    <styleClass />
+                </Button>
+                <Button fx:id="scanGiftCardButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #D1D5DB; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Scan Gift Card">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="5.0" />
+                    </VBox.margin>
+                    <styleClass />
+                </Button>
+                <Button fx:id="notificationsButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #D1D5DB; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Notifications">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="5.0" />
+                    </VBox.margin>
+                    <styleClass />
+                </Button>
+                <Region VBox.vgrow="ALWAYS" />
+                <Button fx:id="logoutButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #EF4444; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Logout Baysa">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="20.0" />
+                    </VBox.margin>
+                    <styleClass />
+                </Button>
+            </children>
+        </VBox>
+
+        <!-- Main Content -->
+        <VBox alignment="TOP_CENTER" prefHeight="750.0" prefWidth="950.0" style="-fx-background-color: #F9FAFB; -fx-padding: 30;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="250.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+                <Text style="-fx-fill: #1F2937; -fx-font-size: 32px; -fx-font-weight: bold; -fx-font-family: 'System';" text="Shop Owner Dashboard" />
+                <Text style="-fx-fill: #6B7280; -fx-font-size: 18px; -fx-font-family: 'System';" text="Manage your shops and offers" />
+                <Label fx:id="welcomeLabel" style="-fx-text-fill: #3B82F6; -fx-font-size: 20px; -fx-font-weight: bold; -fx-font-family: 'System'; -fx-padding: 10 0 20 0;" />
+                <Region prefHeight="30.0" />
+                <HBox alignment="CENTER" spacing="20.0">
+                    <children>
+                        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #FFFFFF; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2); -fx-padding: 20;">
+                            <children>
+                                <Text style="-fx-fill: #1F2937; -fx-font-size: 18px; -fx-font-weight: bold; -fx-font-family: 'System';" text="Your Shops" />
+                                <Text fx:id="shopsCountText" style="-fx-fill: #3B82F6; -fx-font-size: 36px; -fx-font-weight: bold; -fx-font-family: 'System';" />
+                            </children>
+                        </VBox>
+                        <VBox alignment="CENTER" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #FFFFFF; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2); -fx-padding: 20;">
+                            <children>
+                                <Text style="-fx-fill: #1F2937; -fx-font-size: 18px; -fx-font-weight: bold; -fx-font-family: 'System';" text="Your Offers" />
+                                <Text fx:id="offersCountText" style="-fx-fill: #EF4444; -fx-font-size: 36px; -fx-font-weight: bold; -fx-font-family: 'System';" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

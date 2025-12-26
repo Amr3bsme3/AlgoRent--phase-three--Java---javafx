@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="rootPane" prefHeight="750.0" prefWidth="1200.0" style="-fx-background-color: #F9FAFB;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo3.NotificationFixerController">
+    <stylesheets>
+        <URL value="@styles.css" />
+    </stylesheets>
+    <children>
+        <!-- Sidebar -->
+        <VBox fx:id="sidebar" prefWidth="250.0" spacing="0.0" style="-fx-background-color: #1A1F2A; -fx-padding: 20 0 20 0; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 2, 2);" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+                <HBox alignment="CENTER_LEFT" prefHeight="80.0" spacing="12.0" style="-fx-padding: 0 20 20 20;">
+                    <children>
+                        <StackPane prefHeight="50.0" prefWidth="50.0" style="-fx-background-color: #3B82F6; -fx-background-radius: 12; -fx-border-radius: 12;">
+                            <children>
+                                <Label text="AR" textFill="white">
+                                    <font>
+                                        <Font name="System Bold" size="20.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </StackPane>
+                        <Label style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #FFFFFF; -fx-font-family: 'System';" text="AlgoRent" />
+                    </children>
+                </HBox>
+
+                <Button fx:id="dashboardButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #D1D5DB; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Home">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="15.0" />
+                    </VBox.margin>
+                </Button>
+                <Button fx:id="acceptedRequestsButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #D1D5DB; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Accepted Requests">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="5.0" />
+                    </VBox.margin>
+                </Button>
+                <Button fx:id="requestsButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #D1D5DB; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Requests">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="5.0" />
+                    </VBox.margin>
+                </Button>
+
+
+                <Button fx:id="rateButton1" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #D1D5DB; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="My Rate">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                </Button>
+
+
+                <Button fx:id="complaintsButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: white; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Complaints">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="5.0" />
+                    </VBox.margin>
+                </Button>
+
+
+                <Button fx:id="notificationsButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: #3B82F6; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: white; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Notifications">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="5.0" />
+                    </VBox.margin>
+                </Button>
+                <Region VBox.vgrow="ALWAYS" />
+                <Button fx:id="logoutButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" minHeight="50.0" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'System'; -fx-font-size: 14px; -fx-padding: 0 25; -fx-text-fill: #EF4444; -fx-alignment: center-left; -fx-background-radius: 8; -fx-cursor: hand;" text="Logout">
+                    <font>
+                        <Font name="System" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="20.0" />
+                    </VBox.margin>
+                </Button>
+            </children>
+        </VBox>
+
+        <!-- Main Content -->
+        <VBox alignment="TOP_CENTER" prefHeight="750.0" prefWidth="950.0" style="-fx-padding: 30;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="250.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+                <!-- Notifications Section -->
+                <Text style="-fx-fill: #1F2937; -fx-font-size: 32px; -fx-font-weight: bold; -fx-font-family: 'System';" text="Notifications" />
+                <Text style="-fx-fill: #6B7280; -fx-font-size: 18px; -fx-font-family: 'System';" text="View your fixer notifications" />
+                <TableView fx:id="notificationsTable" prefHeight="600.0" prefWidth="900.0">
+                    <columns>
+                        <TableColumn fx:id="notificationIdColumn" prefWidth="100.0" text="Notification ID" />
+                        <TableColumn fx:id="priorityColumn" prefWidth="80.0" text="Priority" />
+                        <TableColumn fx:id="adminIdColumn" prefWidth="80.0" text="Admin ID" />
+                        <TableColumn fx:id="messageColumn" prefWidth="340.0" text="Message" />
+                        <TableColumn fx:id="userTypeColumn" prefWidth="100.0" text="User Type" />
+                        <TableColumn fx:id="createdAtColumn" prefWidth="200.0" text="Created At" />
+                    </columns>
+                    <placeholder>
+                        <Label style="-fx-font-size: 14px; -fx-text-fill: #6B7280;" text="No notifications available for Fixers." />
+                    </placeholder>
+                </TableView>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

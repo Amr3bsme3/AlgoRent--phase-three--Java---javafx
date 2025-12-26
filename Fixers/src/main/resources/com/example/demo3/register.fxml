@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import java.net.URL?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.demo3.RegisterController"
+            prefWidth="600" prefHeight="600" style="-fx-background-color: #1A1F2A;">
+    <stylesheets>
+        <URL value="@styles.css" />
+    </stylesheets>
+    <children>
+        <VBox alignment="CENTER" spacing="20" prefWidth="550" layoutX="25" layoutY="20" prefHeight="560">
+            <!-- Application Title -->
+            <Text text="AlgoRent" style="-fx-font-size: 30; -fx-font-weight: bold; -fx-fill: #FFFFFF; -fx-font-family: 'System';" />
+            <Text text="Apartment Management System" style="-fx-font-size: 16; -fx-fill: #D1D5DB; -fx-font-family: 'System';" />
+
+            <!-- Register Form -->
+            <VBox spacing="15" style="-fx-background-color: #2D3748; -fx-background-radius: 15; -fx-padding: 25; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 0, 2);">
+                <Label text="Create Your Account" style="-fx-font-size: 22; -fx-font-weight: bold; -fx-text-fill: #FFFFFF; -fx-font-family: 'System';" />
+
+                <!-- Two-Column Form Layout -->
+                <GridPane hgap="20" vgap="10" alignment="CENTER">
+                    <!-- Column 0: Personal Info -->
+                    <VBox GridPane.columnIndex="0" GridPane.rowIndex="0" spacing="5">
+                        <Label text="Full Name" style="-fx-font-size: 14; -fx-text-fill: #D1D5DB; -fx-font-family: 'System';" />
+                        <TextField fx:id="nameField" promptText="Enter your full name" style="-fx-pref-width: 250; -fx-background-color: #4A5568; -fx-border-color: #6B7280; -fx-border-radius: 5; -fx-pref-height: 35; -fx-text-fill: #FFFFFF; -fx-prompt-text-fill: #A0AEC0; -fx-font-size: 14; -fx-font-family: 'System';" />
+                    </VBox>
+
+                    <VBox GridPane.columnIndex="0" GridPane.rowIndex="1" spacing="5">
+                        <Label text="Email Address" style="-fx-font-size: 14; -fx-text-fill: #D1D5DB; -fx-font-family: 'System';" />
+                        <TextField fx:id="emailField" promptText="Enter your email" style="-fx-pref-width: 250; -fx-background-color: #4A5568; -fx-border-color: #6B7280; -fx-border-radius: 5; -fx-pref-height: 35; -fx-text-fill: #FFFFFF; -fx-prompt-text-fill: #A0AEC0; -fx-font-size: 14; -fx-font-family: 'System';" />
+                    </VBox>
+
+                    <VBox GridPane.columnIndex="0" GridPane.rowIndex="2" spacing="5">
+                        <Label text="Password" style="-fx-font-size: 14; -fx-text-fill: #D1D5DB; -fx-font-family: 'System';" />
+                        <PasswordField fx:id="passwordField" promptText="Enter your password" style="-fx-pref-width: 250; -fx-background-color: #4A5568; -fx-border-color: #6B7280; -fx-border-radius: 5; -fx-pref-height: 35; -fx-text-fill: #FFFFFF; -fx-prompt-text-fill: #A0AEC0; -fx-font-size: 14; -fx-font-family: 'System';" />
+                    </VBox>
+
+                    <VBox GridPane.columnIndex="0" GridPane.rowIndex="3" spacing="5">
+                        <Label text="User Type" style="-fx-font-size: 14; -fx-text-fill: #D1D5DB; -fx-font-family: 'System';" />
+                        <ChoiceBox fx:id="usertypeChoice" style="-fx-pref-width: 250; -fx-background-color: #4A5568; -fx-border-color: #6B7280; -fx-border-radius: 5; -fx-pref-height: 35; -fx-text-fill: #FFFFFF; -fx-font-size: 14; -fx-font-family: 'System';" />
+                    </VBox>
+
+                    <!-- New Fixer Type Selection -->
+                    <VBox GridPane.columnIndex="0" GridPane.rowIndex="4" spacing="5">
+                        <Label fx:id="fixerTypeLabel" text="Fixer Type" style="-fx-font-size: 14; -fx-text-fill: #D1D5DB; -fx-font-family: 'System';" />
+                        <ChoiceBox fx:id="fixerTypeChoice" style="-fx-pref-width: 250; -fx-background-color: #4A5568; -fx-border-color: #6B7280; -fx-border-radius: 5; -fx-pref-height: 35; -fx-text-fill: #FFFFFF; -fx-font-size: 14; -fx-font-family: 'System';" />
+                    </VBox>
+
+                    <!-- Column 1: Location Info -->
+                    <VBox GridPane.columnIndex="1" GridPane.rowIndex="0" spacing="5">
+                        <Label text="Governorate" style="-fx-font-size: 14; -fx-text-fill: #D1D5DB; -fx-font-family: 'System';" />
+                        <ChoiceBox fx:id="govChoice" style="-fx-pref-width: 250; -fx-background-color: #4A5568; -fx-border-color: #6B7280; -fx-border-radius: 5; -fx-pref-height: 35; -fx-text-fill: #FFFFFF; -fx-font-size: 14; -fx-font-family: 'System';" />
+                    </VBox>
+
+                    <VBox GridPane.columnIndex="1" GridPane.rowIndex="1" spacing="5">
+                        <Label text="Address" style="-fx-font-size: 14; -fx-text-fill: #D1D5DB; -fx-font-family: 'System';" />
+                        <TextField fx:id="makanField" promptText="Enter your address" style="-fx-pref-width: 250; -fx-background-color: #4A5568; -fx-border-color: #6B7280; -fx-border-radius: 5; -fx-pref-height: 35; -fx-text-fill: #FFFFFF; -fx-prompt-text-fill: #A0AEC0; -fx-font-size: 14; -fx-font-family: 'System';" />
+                    </VBox>
+                </GridPane>
+
+                <!-- Error/Success Message -->
+                <Label fx:id="errorLabel" style="-fx-text-fill: #EF4444; -fx-wrap-text: true; -fx-pref-width: 520; -fx-alignment: center; -fx-font-size: 12; -fx-font-family: 'System';" />
+
+                <!-- Register Button -->
+                <HBox spacing="10" alignment="CENTER">
+                    <Button fx:id="registerButton" text="Register" onAction="#handleRegister"
+                            style="-fx-background-color: #3B82F6; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-pref-width: 150; -fx-pref-height: 40; -fx-background-radius: 8; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 1);" />
+                </HBox>
+
+                <!-- Loading Indicator -->
+                <ProgressIndicator fx:id="progressIndicator"
+                                   visible="false"
+                                   maxWidth="30" maxHeight="30"
+                                   style="-fx-progress-color: #3B82F6;" />
+
+                <!-- Login Link -->
+                <HBox alignment="CENTER" spacing="5">
+                    <Label text="Already have an account?" style="-fx-text-fill: #D1D5DB; -fx-font-size: 12; -fx-font-family: 'System';" />
+                    <Hyperlink fx:id="loginLink" text="Login Now" onAction="#handleLoginLink"
+                               style="-fx-text-fill: #3B82F6; -fx-font-weight: bold; -fx-font-size: 12; -fx-cursor: hand; -fx-font-family: 'System';" />
+                </HBox>
+            </VBox>
+
+            <!-- Add spacing to extend to bottom -->
+            <Region VBox.vgrow="ALWAYS" prefHeight="50" />
+        </VBox>
+    </children>
+</AnchorPane>

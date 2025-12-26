@@ -1,0 +1,126 @@
+/* Sidebar Button Styles */
+.sidebar-button {
+    -fx-background-color: #1A237E;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-border-width: 0 0 0 5px;
+    -fx-border-color: #7E57C2;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #303F9F;
+    -fx-text-fill: #FFEB3B;
+    -fx-border-color: #FFC107;
+}
+
+.sidebar-button:pressed {
+    -fx-background-color: #3949AB;
+    -fx-border-color: #FF9800;
+}
+
+.sidebar-button.active {
+    -fx-background-color: #283593;
+    -fx-border-color: #FF5722;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Action Button Styles */
+.action-button {
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.action-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #42A5F5, #1976D2);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 10, 0, 4, 4);
+}
+
+.action-button:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);
+}
+
+/* TableView Styles */
+.modern-table {
+    -fx-font-family: 'Segoe UI';
+    -fx-font-size: 13px;
+}
+
+.modern-table .column-header {
+    -fx-background-color: #F5F7FA;
+    -fx-border-color: #E0E0E0;
+    -fx-padding: 10px;
+}
+
+.modern-table .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E0E0E0;
+    -fx-padding: 8px;
+}
+
+.modern-table .table-row-cell:odd {
+    -fx-background-color: #F9FAFB;
+}
+
+.modern-table .table-row-cell:hover {
+    -fx-background-color: #E3F2FD;
+    -fx-cursor: hand;
+}
+
+/* GridPane Styles (for Recent Orders) */
+.modern-table .grid-pane {
+    -fx-background-color: #FFFFFF;
+}
+
+.modern-table .grid-pane .label {
+    -fx-padding: 8px;
+}
+
+.modern-table .grid-pane .row {
+    -fx-background-color: #FFFFFF;
+}
+
+.modern-table .grid-pane .row:odd {
+    -fx-background-color: #F9FAFB;
+}
+
+.modern-table .grid-pane .row:hover {
+    -fx-background-color: #E3F2FD;
+    -fx-cursor: hand;
+}
+
+/* TextField and PasswordField Styles */
+.text-field, .password-field {
+    -fx-background-color: #F9FAFB;
+    -fx-border-color: #E0E0E0;
+    -fx-border-radius: 5;
+    -fx-padding: 8px;
+    -fx-transition: all 0.3s ease;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #1E88E5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);
+}
+
+/* Hyperlink Styles */
+.login-hyperlink {
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.login-hyperlink:hover {
+    -fx-text-fill: #42A5F5;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-underline: true;
+}
+
+.progress-indicator {
+    -fx-progress-color: #1565C0; /* Matches your theme */
+} 

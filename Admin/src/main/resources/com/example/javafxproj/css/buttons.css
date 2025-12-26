@@ -1,0 +1,180 @@
+/* Modern Button Styles for all buttons in the system */
+
+/* Standard Button */
+.button {
+    -fx-background-color: #3F51B5;
+    -fx-text-fill: white;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px 16px;
+    -fx-font-size: 14px;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 4, 0, 0, 1);
+    -fx-transition: all 0.2s ease;
+}
+
+.button:hover {
+    -fx-background-color: #5C6BC0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 8, 0, 0, 2);
+    -fx-translate-y: -1px;
+}
+
+.button:pressed {
+    -fx-background-color: #303F9F;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 2, 0, 0, 1);
+    -fx-translate-y: 1px;
+}
+
+/* Primary Action Button */
+.button.primary {
+    -fx-background-color: #2196F3;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button.primary:hover {
+    -fx-background-color: #42A5F5;
+}
+
+.button.primary:pressed {
+    -fx-background-color: #1976D2;
+}
+
+/* Secondary Action Button */
+.button.secondary {
+    -fx-background-color: white;
+    -fx-text-fill: #3F51B5;
+    -fx-border-color: #3F51B5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+}
+
+.button.secondary:hover {
+    -fx-background-color: #E8EAF6;
+}
+
+.button.secondary:pressed {
+    -fx-background-color: #C5CAE9;
+}
+
+/* Success Button */
+.button.success {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+}
+
+.button.success:hover {
+    -fx-background-color: #66BB6A;
+}
+
+.button.success:pressed {
+    -fx-background-color: #388E3C;
+}
+
+/* Warning Button */
+.button.warning {
+    -fx-background-color: #FF9800;
+    -fx-text-fill: white;
+}
+
+.button.warning:hover {
+    -fx-background-color: #FFA726;
+}
+
+.button.warning:pressed {
+    -fx-background-color: #F57C00;
+}
+
+/* Danger Button */
+.button.danger {
+    -fx-background-color: #F44336;
+    -fx-text-fill: white;
+}
+
+.button.danger:hover {
+    -fx-background-color: #EF5350;
+}
+
+.button.danger:pressed {
+    -fx-background-color: #D32F2F;
+}
+
+/* Icon Button */
+.button.icon {
+    -fx-background-color: transparent;
+    -fx-background-radius: 100px;
+    -fx-padding: 8px;
+    -fx-min-width: 36px;
+    -fx-min-height: 36px;
+    -fx-max-width: 36px;
+    -fx-max-height: 36px;
+}
+
+.button.icon:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.1);
+    -fx-translate-y: 0;
+}
+
+.button.icon:pressed {
+    -fx-background-color: rgba(0, 0, 0, 0.2);
+    -fx-translate-y: 0;
+}
+
+/* Rounded Button */
+.button.rounded {
+    -fx-background-radius: 50px;
+}
+
+/* Small Button */
+.button.small {
+    -fx-font-size: 12px;
+    -fx-padding: 5px 10px;
+}
+
+/* Large Button */
+.button.large {
+    -fx-font-size: 16px;
+    -fx-padding: 12px 24px;
+}
+
+/* Button Bar (for groups of buttons) */
+.button-bar {
+    -fx-spacing: 10px;
+}
+
+/* Disabled Button State */
+.button:disabled {
+    -fx-background-color: #E0E0E0;
+    -fx-text-fill: #9E9E9E;
+    -fx-opacity: 0.7;
+    -fx-cursor: default;
+    -fx-effect: none;
+}
+
+/* Button with icon and text */
+.button.with-icon {
+    -fx-content-display: left;
+    -fx-graphic-text-gap: 10px;
+}
+
+/* Floating Action Button */
+.button.fab {
+    -fx-background-color: #FF4081;
+    -fx-background-radius: 100px;
+    -fx-min-width: 56px;
+    -fx-min-height: 56px;
+    -fx-max-width: 56px;
+    -fx-max-height: 56px;
+    -fx-padding: 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 4);
+}
+
+.button.fab:hover {
+    -fx-background-color: #FF80AB;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 15, 0, 0, 6);
+}
+
+.button.fab:pressed {
+    -fx-background-color: #F50057;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 5, 0, 0, 2);
+} 

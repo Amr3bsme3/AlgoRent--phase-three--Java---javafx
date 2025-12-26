@@ -1,0 +1,140 @@
+/* Modern Form Controls Styles */
+
+/* Common styles for form controls */
+.text-field, .combo-box-base, .text-area, .spinner {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 5px;
+    -fx-border-color: #E0E0E0;
+    -fx-border-radius: 5px;
+    -fx-padding: 8px;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 4, 0, 0, 1);
+    -fx-transition: border-color 0.2s;
+}
+
+/* Focused state */
+.text-field:focused, .combo-box-base:focused, .text-area:focused, .spinner:focused {
+    -fx-border-color: #3F51B5;
+    -fx-effect: dropshadow(gaussian, rgba(63,81,181,0.2), 8, 0, 0, 1);
+    -fx-background-insets: 0;
+}
+
+/* Hover state */
+.text-field:hover, .combo-box-base:hover, .text-area:hover, .spinner:hover {
+    -fx-border-color: #C5CAE9;
+}
+
+/* Text Field Specific Styles */
+.text-field {
+    -fx-highlight-fill: #E8EAF6;
+    -fx-highlight-text-fill: #303F9F;
+}
+
+/* Combo Box Specific Styles */
+.combo-box-base {
+    -fx-cursor: hand;
+}
+
+.combo-box-base .arrow-button {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+.combo-box-base .arrow {
+    -fx-background-color: #3F51B5;
+    -fx-padding: 4px;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #E0E0E0;
+    -fx-border-radius: 5px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 0, 5);
+    -fx-padding: 5px;
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 8px;
+    -fx-text-fill: #212121;
+    -fx-font-family: 'Segoe UI', sans-serif;
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: #E8EAF6;
+}
+
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: #C5CAE9;
+    -fx-text-fill: #3F51B5;
+}
+
+/* Text Area Specific Styles */
+.text-area {
+    -fx-background-insets: 0;
+    -fx-highlight-fill: #E8EAF6;
+    -fx-highlight-text-fill: #303F9F;
+}
+
+.text-area .content {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 5px;
+}
+
+.text-area:focused .content {
+    -fx-background-color: #FFFFFF;
+}
+
+/* Textarea Scrollbar Styling */
+.text-area .scroll-bar:vertical {
+    -fx-background-color: #F1F1F1;
+    -fx-background-radius: 0;
+}
+
+.text-area .scroll-bar:vertical .thumb {
+    -fx-background-color: #C1C1C1;
+    -fx-background-radius: 2px;
+}
+
+.text-area .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #A8A8A8;
+}
+
+/* Validation Styles */
+.text-field.error, .combo-box-base.error, .text-area.error, .spinner.error {
+    -fx-border-color: #F44336;
+}
+
+.text-field.success, .combo-box-base.success, .text-area.success, .spinner.success {
+    -fx-border-color: #4CAF50;
+}
+
+/* Disabled State */
+.text-field:disabled, .combo-box-base:disabled, .text-area:disabled, .spinner:disabled {
+    -fx-opacity: 0.7;
+    -fx-background-color: #F5F5F5;
+    -fx-text-fill: #9E9E9E;
+    -fx-border-color: #E0E0E0;
+}
+
+/* Label Styles for Form */
+.form-label {
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #757575;
+    -fx-font-weight: normal;
+    -fx-padding: 0 0 5px 0;
+}
+
+/* Required field indicator */
+.required-field .form-label:after {
+    -fx-text-fill: #F44336;
+    -fx-content: " *";
+}
+
+/* Form Group with label and control */
+.form-group {
+    -fx-spacing: 5px;
+} 

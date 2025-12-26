@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="rootPane" prefHeight="750.0" prefWidth="1200.0" style="-fx-background-color: #EAF0F6;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dashboard.ServicesController">
+    <children>
+        <!-- Sidebar (unchanged) -->
+        <VBox fx:id="sidebar" prefWidth="250.0" spacing="5.0" style="-fx-background-color: #FFFFFF; -fx-padding: 20; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 5, 5);" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+                <!-- Logo and title -->
+                <HBox alignment="CENTER_LEFT" prefHeight="63.0" prefWidth="210.0" spacing="12.0">
+                    <VBox.margin>
+                        <Insets bottom="25.0" />
+                    </VBox.margin>
+                </HBox>
+
+                <!-- Sidebar Buttons with Colored Icons -->
+                <Button fx:id="dashboardButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Home page">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #0288D1;" text="🏠" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="usersButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Apartments">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #388E3C;" text="🏢" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="historyButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Offers">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #FBC02D;" text="💰" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="analyticsButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Analytics">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #0288D1;" text="📊" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="ticketsButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Khedma">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #6D4C41;" text="🛠" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="saleListButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Hospital Guide">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #D32F2F;" text="🏥" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="reportsButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Masari">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #FBC02D;" text="💸" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="settingsButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Gift Card">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #E91E63;" text="🎁" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="services_button" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: linear-gradient(to bottom right, #1E88E5, #1565C0); -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: white; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Servises">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #6D4C41;" text="🛠️" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="toprate_button" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Top Rated">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #FDD835;" text="⭐" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="Complain_button" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Complain">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #D32F2F;" text="⚠" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Button fx:id="rec_button1" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #333333; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Recomendation">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #388E3C;" text="👍" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                </Button>
+                <Region VBox.vgrow="ALWAYS" />
+                <!-- Logout Button -->
+                <Button fx:id="logoutButton" alignment="BASELINE_LEFT" contentDisplay="LEFT" prefWidth="Infinity" style="-fx-background-color: transparent; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 10px 15px; -fx-text-fill: #D32F2F; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 2, 2);" text="Logout">
+                    <graphic>
+                        <Label style="-fx-font-size: 18px; -fx-text-fill: #D32F2F;" text="🚪" />
+                    </graphic>
+                    <styleClass>
+                        <String fx:value="sidebar-button" />
+                    </styleClass>
+                    <VBox.margin>
+                        <Insets bottom="15.0" />
+                    </VBox.margin>
+                </Button>
+            </children>
+        </VBox>
+
+        <ImageView fitHeight="273.0" fitWidth="279.0" layoutX="-13.0" layoutY="-87.0">
+            <image>
+                <Image url="@../../../icons/modified_logo (1).png" />
+            </image>
+
+        </ImageView>
+
+        <!-- Title -->
+        <Text layoutX="608.0" layoutY="86.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Services" wrappingWidth="250.4" AnchorPane.bottomAnchor="648.94140625" AnchorPane.leftAnchor="608.0" AnchorPane.rightAnchor="358.4" AnchorPane.topAnchor="21.25390625">
+            <font>
+                <Font name="Segoe UI Bold" size="60.0" />
+            </font>
+            <fill>
+                <LinearGradient endX="0.5" endY="1.0" startX="0.5" startY="0.0">
+                    <stops>
+                        <Stop offset="0.0">
+                            <color>
+                                <Color red="0.11764705882352941" green="0.5647058823529412" blue="0.8117647058823529" />
+                            </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                            <color>
+                                <Color red="0.20392156862745098" green="0.596078431372549" blue="0.8588235294117647" />
+                            </color>
+                        </Stop>
+                    </stops>
+                </LinearGradient>
+            </fill>
+            <effect>
+                <DropShadow color="#00000033" radius="5.0" />
+            </effect>
+        </Text>
+
+        <!-- Sorting Controls -->
+        <HBox layoutX="298.0" layoutY="120.0" spacing="10.0" AnchorPane.leftAnchor="298.0" AnchorPane.topAnchor="120.0">
+            <children>
+                <Label style="-fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-text-fill: #333333;" text="Filter by Location:" />
+                <ComboBox fx:id="locationComboBox" prefWidth="200.0" promptText="Select Location" />
+                <Button fx:id="showAcceptedButton" style="-fx-background-color: #1E88E5; -fx-text-fill: white; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 8px 16px; -fx-background-radius: 8;" text="Show My Requests" />
+                <Button fx:id="urgentRequestButton" style="-fx-background-color: #D32F2F; -fx-text-fill: white; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 8px 16px; -fx-background-radius: 8;" text="Send Urgent Request" />
+                <Button fx:id="runUserAppButton" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-family: 'Segoe UI'; -fx-font-size: 14px; -fx-padding: 8px 16px; -fx-background-radius: 8;" text="Run User App" />
+            </children>
+        </HBox>
+
+        <!-- Fixers Table -->
+        <TableView fx:id="fixersTable" layoutX="298.0" layoutY="170.0" prefHeight="500.0" prefWidth="850.0" AnchorPane.leftAnchor="298.0" AnchorPane.topAnchor="170.0">
+            <columns>
+                <TableColumn fx:id="idColumn" prefWidth="75.0" text="ID" />
+                <TableColumn fx:id="nameColumn" prefWidth="150.0" text="Name" />
+                <TableColumn fx:id="emailColumn" prefWidth="200.0" text="Email" />
+                <TableColumn fx:id="fixerTypeColumn" prefWidth="100.0" text="Fixer Type" />
+                <TableColumn fx:id="govColumn" prefWidth="100.0" text="Governorate" />
+                <TableColumn fx:id="makanColumn" prefWidth="100.0" text="Location" />
+                <TableColumn fx:id="actionColumn" prefWidth="125.0" text="Action" />
+            </columns>
+        </TableView>
+    </children>
+
+    <stylesheets>
+        <String fx:value="modern-dashboard.css" />
+    </stylesheets>
+</AnchorPane>

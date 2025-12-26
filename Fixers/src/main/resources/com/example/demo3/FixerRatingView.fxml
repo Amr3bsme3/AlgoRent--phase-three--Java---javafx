@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="500" prefWidth="400" spacing="20" style="-fx-background-color: #F5F7FA;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo3.FixerRatingViewController">
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20" />
+    </padding>
+
+    <!-- Title -->
+    <Label fx:id="fixerNameLabel" text="Loading..." wrapText="true" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #333; -fx-alignment: center;" />
+
+    <!-- Card for rating information -->
+    <Pane style="-fx-background-color: #FFFFFF; -fx-border-radius: 10; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2); -fx-padding: 20;">
+        <VBox alignment="CENTER" spacing="15">
+            <!-- Average Rating -->
+            <HBox alignment="CENTER" spacing="10">
+                <Label text="Average Rating:" style="-fx-font-size: 16px; -fx-text-fill: #666;" />
+                <Label fx:id="averageRateLabel" text="-/5" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #333;" />
+                <HBox fx:id="starRatingBox" spacing="5" />
+            </HBox>
+
+            <!-- Number of Ratings -->
+            <HBox alignment="CENTER" spacing="10">
+                <Label text="Number of Ratings:" style="-fx-font-size: 16px; -fx-text-fill: #666;" />
+                <Label fx:id="customerCountLabel" text="-" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #333;" />
+            </HBox>
+
+            <!-- Latest Comment -->
+            <VBox alignment="CENTER" spacing="5">
+                <Label text="Latest Comment:" style="-fx-font-size: 16px; -fx-text-fill: #666;" />
+                <Label fx:id="latestCommentLabel" prefWidth="300" text="No comments yet." wrapText="true" style="-fx-font-size: 14px; -fx-text-fill: #333; -fx-alignment: center;" />
+            </VBox>
+
+            <!-- No Rating Data Message -->
+            <Label fx:id="noRatingDataLabel" text="No rating data available." visible="false" style="-fx-font-size: 14px; -fx-text-fill: #D32F2F;" />
+        </VBox>
+    </Pane>
+
+    <!-- Back to Home Button -->
+    <Button fx:id="backToHomeButton" text="Back to Home" onAction="#openHomePageScene" style="-fx-background-color: #1976D2; -fx-text-fill: #FFFFFF; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 10 20; -fx-background-radius: 5; -fx-cursor: hand;" />
+</VBox>

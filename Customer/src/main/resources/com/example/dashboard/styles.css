@@ -1,0 +1,54 @@
+.root {
+    -fx-background-color: #1e1e1e;
+}
+
+.top-bar {
+    -fx-background-color: #2a2a2a;
+    -fx-padding: 10;
+    -fx-spacing: 10;
+}
+
+.app-title {
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.sidebar {
+    -fx-background-color: #2a2a2a;
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+.section-title {
+    -fx-font-size: 16px;
+    -fx-text-fill: white;
+}
+
+.combo-box {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: white;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: #3a3a3a;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: #4a4a4a;
+}
+
+.button {
+    -fx-background-color: #4a4a4a;
+    -fx-text-fill: white;
+    -fx-padding: 5 10;
+}
+
+.button:hover {
+    -fx-background-color: #5a5a5a;
+}
+
+.check-box .text {
+    -fx-fill: white;
+}

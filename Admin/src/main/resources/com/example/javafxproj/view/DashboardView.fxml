@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1030.0" style="-fx-background-color: #F5F5F5;" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.javafxproj.controller.DashboardController">
+   <children>
+      <VBox layoutX="14.0" layoutY="14.0" prefHeight="720.0" prefWidth="1030.0" spacing="20.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Label text="Dashboard Overview" textFill="#2d3447">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="10.0" left="20.0" top="20.0" />
+               </VBox.margin>
+            </Label>
+            <HBox prefHeight="150.0" prefWidth="1030.0" spacing="20.0">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" />
+               </VBox.margin>
+               <children>
+                  <Pane prefHeight="150.0" prefWidth="230.0" style="-fx-background-color: #3498db; -fx-background-radius: 10;" styleClass="dashboard-card">
+                     <children>
+                        <Label layoutX="20.0" layoutY="20.0" text="Total Students" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="totalStudentsLabel" alignment="CENTER" layoutX="20.0" layoutY="50.0" prefHeight="80.0" prefWidth="190.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="48.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="150.0" prefWidth="230.0" style="-fx-background-color: #2ecc71; -fx-background-radius: 10;" styleClass="dashboard-card">
+                     <children>
+                        <Label layoutX="20.0" layoutY="20.0" text="Total Fixers" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="totalFixersLabel" alignment="CENTER" layoutX="20.0" layoutY="50.0" prefHeight="80.0" prefWidth="190.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="48.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="150.0" prefWidth="230.0" style="-fx-background-color: #e74c3c; -fx-background-radius: 10;" styleClass="dashboard-card">
+                     <children>
+                        <Label layoutX="20.0" layoutY="20.0" text="Apartment Owners" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="totalApartmentOwnersLabel" alignment="CENTER" layoutX="20.0" layoutY="50.0" prefHeight="80.0" prefWidth="190.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="48.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane prefHeight="150.0" prefWidth="230.0" style="-fx-background-color: #9b59b6; -fx-background-radius: 10;" styleClass="dashboard-card">
+                     <children>
+                        <Label layoutX="20.0" layoutY="20.0" text="Shop Owners" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="totalShopOwnersLabel" alignment="CENTER" layoutX="20.0" layoutY="50.0" prefHeight="80.0" prefWidth="190.0" text="0" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="48.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </HBox>
+            <GridPane hgap="20.0" vgap="20.0" VBox.vgrow="ALWAYS">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="400.0" prefHeight="450.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <VBox prefHeight="500.0" prefWidth="505.0" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 10;" styleClass="dashboard-card">
+                     <children>
+                        <Label text="User Distribution">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets bottom="10.0" left="20.0" top="20.0" />
+                           </VBox.margin>
+                        </Label>
+                        <PieChart fx:id="userTypePieChart" labelsVisible="true" legendSide="RIGHT" prefHeight="400.0" prefWidth="505.0" title="User Types" VBox.vgrow="ALWAYS">
+                           <VBox.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </VBox.margin>
+                        </PieChart>
+                     </children>
+                     <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </padding>
+                  </VBox>
+                  <VBox prefHeight="500.0" prefWidth="505.0" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 10;" styleClass="dashboard-card" GridPane.columnIndex="1">
+                     <children>
+                        <Label text="Fixer Type Distribution">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets bottom="10.0" left="20.0" top="20.0" />
+                           </VBox.margin>
+                        </Label>
+                        <BarChart fx:id="fixerTypeBarChart" animated="false" barGap="3.0" categoryGap="10.0" legendSide="TOP" prefHeight="400.0" prefWidth="505.0" title="Fixer Types" VBox.vgrow="ALWAYS">
+                          <xAxis>
+                            <CategoryAxis label="Fixer Type" side="BOTTOM" />
+                          </xAxis>
+                          <yAxis>
+                            <NumberAxis autoRanging="false" label="Count" minorTickCount="0" side="LEFT" tickLabelGap="5.0" tickUnit="1.0" upperBound="5.0" />
+                          </yAxis>
+                           <VBox.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </VBox.margin>
+                        </BarChart>
+                     </children>
+                     <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </padding>
+                  </VBox>
+               </children>
+               <VBox.margin>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="10.0" />
+               </VBox.margin>
+            </GridPane>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane> 
